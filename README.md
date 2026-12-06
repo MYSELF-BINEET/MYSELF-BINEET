@@ -111,7 +111,7 @@ const bineet = {
 ### 📈 Performance Indicators
 
 <div align="center">
-  <img src="https://img.shields.io/badge/🎯-Problem_Solver-FF6B6B?style=for-the-badge&logo=target&logoColor=white"/>
+  <!-- <img src="https://img.shields.io/badge/🎯-Problem_Solver-FF6B6B?style=for-the-badge&logo=target&logoColor=white"/> -->
   <img src="https://img.shields.io/badge/⚡-Fast_Learner-FFD93D?style=for-the-badge&logo=lightning&logoColor=black"/>
   <img src="https://img.shields.io/badge/🤝-Team_Player-4CAF50?style=for-the-badge&logo=handshake&logoColor=white"/>
   <img src="https://img.shields.io/badge/💡-Innovative_Thinker-9C27B0?style=for-the-badge&logo=lightbulb&logoColor=white"/>
