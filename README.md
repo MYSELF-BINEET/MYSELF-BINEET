@@ -61,10 +61,10 @@ const bineet = {
       <b>Languages</b><br>
       <img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css&theme=dark" height="40"/>
     </td>
-    <td align="center" width="20%">
+    <!-- <td align="center" width="20%">
       <b>Frontend</b><br>
       <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,sass,figma&theme=dark" height="40"/>
-    </td>
+    </td> -->
     <td align="center" width="20%">
       <b>Backend</b><br>
       <img src="https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,postgresql,mysql&theme=dark" height="40"/>
@@ -73,10 +73,10 @@ const bineet = {
       <b>DevOps/Cloud</b><br>
       <img src="https://skillicons.dev/icons?i=docker,aws,jenkins,git,github,vscode&theme=dark" height="40"/>
     </td>
-    <td align="center" width="20%">
+    <!-- <td align="center" width="20%">
       <b>Tools</b><br>
       <img src="https://skillicons.dev/icons?i=ps,figma,postman,vercel,netlify,heroku&theme=dark" height="40"/>
-    </td>
+    </td> -->
   </tr>
 </table>
 
