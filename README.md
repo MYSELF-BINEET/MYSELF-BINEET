@@ -80,16 +80,14 @@ const bineet = {
   </tr>
 </table>
 
-## <img src="https://skillicons.dev/icons?i=github&theme=dark" width="24"/> GitHub Analytics & Performance
-
 <div align="center">
   
 ### 📊 Code Statistics
 <table>
   <tr>
-    <td>
+    <!-- <td>
       <img src="https://github-readme-stats.vercel.app/api?username=myself-bineet&show_icons=true&count_private=true&theme=radical&hide_border=true&include_all_commits=true&custom_title=📈%20Bineet's%20Code%20Journey&title_color=FF6B6B&icon_color=FFD93D&text_color=FFFFFF&bg_color=0d1117" width="100%" />
-    </td>
+    </td> -->
     <td>
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=myself-bineet&theme=radical&hide_border=true&stroke=5E60CE&ring=FF6B6B&fire=FFD93D&currStreakLabel=5E60CE" width="100%" />
     </td>
@@ -111,7 +109,7 @@ const bineet = {
 ### 📈 Performance Indicators
 
 <div align="center">
-  <!-- <img src="https://img.shields.io/badge/🎯-Problem_Solver-FF6B6B?style=for-the-badge&logo=target&logoColor=white"/> -->
+  <img src="https://img.shields.io/badge/🎯-Problem_Solver-FF6B6B?style=for-the-badge&logo=target&logoColor=white"/>
   <img src="https://img.shields.io/badge/⚡-Fast_Learner-FFD93D?style=for-the-badge&logo=lightning&logoColor=black"/>
   <img src="https://img.shields.io/badge/🤝-Team_Player-4CAF50?style=for-the-badge&logo=handshake&logoColor=white"/>
   <img src="https://img.shields.io/badge/💡-Innovative_Thinker-9C27B0?style=for-the-badge&logo=lightbulb&logoColor=white"/>
